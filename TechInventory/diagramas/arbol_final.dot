@@ -1,0 +1,34 @@
+digraph ABB {
+graph [bgcolor="white", rankdir=TB, nodesep=0.24, ranksep=0.48, pad=0.12];
+node [shape=circle, style=filled, fillcolor="#EAF2F8", color="#355C7D", fontname="DejaVu Sans", fontsize=17, width=0.52, fixedsize=true];
+edge [color="#54738C", arrowsize=0.65, penwidth=1.5];
+n65 [label="65" ,fillcolor="#193A52",fontcolor="white"];
+n65 -> n35;
+n35 [label="35" ];
+n35 -> n25;
+n25 [label="25" ];
+n35 -> n45;
+n45 [label="45" ];
+n45 -> n40;
+n40 [label="40" ];
+n45 -> n55;
+n55 [label="55" ];
+n55 -> n50;
+n50 [label="50" ];
+v55_derecho [style=invis, width=0.02, label=""];
+n55 -> v55_derecho [style=invis];
+n65 -> n90;
+n90 [label="90" ];
+n90 -> n75;
+n75 [label="75" ];
+n75 -> n70;
+n70 [label="70" ];
+n75 -> n80;
+n80 [label="80" ];
+n90 -> n95;
+n95 [label="95" ];
+v95_izquierdo [style=invis, width=0.02, label=""];
+n95 -> v95_izquierdo [style=invis];
+n95 -> n100;
+n100 [label="100" ];
+}

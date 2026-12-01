@@ -1,0 +1,93 @@
+<!doctype html><html lang="es"><meta charset="utf-8">
+<title>Evidencias de ejecución de TechInventory</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#e9eef2;color:#172532;
+font-family:Arial,sans-serif;padding:30px}main{width:1100px;margin:auto}
+h1{font-size:30px;margin:0 0 12px}p{line-height:1.5;font-size:19px}
+section{background:#fff;padding:25px 28px;margin:24px 0;border:1px solid #ccd7df}
+h2{font-size:25px;margin:0 0 14px}pre{font:23px/1.46 'DejaVu Sans Mono',monospace;
+white-space:pre-wrap;overflow-wrap:anywhere;margin:0;background:#111c2b;
+color:#f4f7fb;padding:24px}small{display:block;font-size:17px;margin-top:13px;color:#495a68}
+@media print{body{padding:0;background:#fff}main{width:100%}section{break-inside:avoid}}
+</style><main><h1>Evidencias de ejecución de TechInventory</h1>
+<p>Visor local de la salida real de Python. Las nueve operaciones se ejecutaron sobre un mismo árbol, sin reiniciarlo entre pruebas. El archivo salida_pruebas.txt conserva el registro completo. Las imágenes PNG se capturaron por separado en una terminal real.</p>
+<section id="prueba-1"><h2>Prueba 1 de 9</h2><pre>TECHINVENTORY | PRUEBA 1 DE 9
+Estado acumulado: las pruebas anteriores se conservan.
+
+Operación: buscar el ID 75
+Ruta: 65 -&gt; 85 -&gt; 75
+Comparaciones conceptuales de claves: 3
+Resultado: encontrado 75 - Disco SSD
+
+Total de productos: 15
+Verificación: resultado obtenido = resultado esperado [CORRECTO]</pre><small>Fuente: ejecución de codigo/pruebas.py · Datos reales sin editar · Estado acumulado</small></section>
+<section id="prueba-2"><h2>Prueba 2 de 9</h2><pre>TECHINVENTORY | PRUEBA 2 DE 9
+Estado acumulado: las pruebas anteriores se conservan.
+
+Operación: buscar el ID 99
+Ruta: 65 -&gt; 85 -&gt; 95 -&gt; 100
+Comparaciones conceptuales de claves: 4
+Resultado: ID 99 no encontrado.
+
+Total de productos: 15
+Verificación: resultado obtenido = resultado esperado [CORRECTO]</pre><small>Fuente: ejecución de codigo/pruebas.py · Datos reales sin editar · Estado acumulado</small></section>
+<section id="prueba-3"><h2>Prueba 3 de 9</h2><pre>TECHINVENTORY | PRUEBA 3 DE 9
+Estado acumulado: las pruebas anteriores se conservan.
+
+Operación: insertar el ID 50
+Nombre de prueba: Producto de prueba
+Resultado: insertado como hijo izquierdo del ID 55.
+
+Total de productos: 16
+Verificación: resultado obtenido = resultado esperado [CORRECTO]</pre><small>Fuente: ejecución de codigo/pruebas.py · Datos reales sin editar · Estado acumulado</small></section>
+<section id="prueba-4"><h2>Prueba 4 de 9</h2><pre>TECHINVENTORY | PRUEBA 4 DE 9
+Estado acumulado: las pruebas anteriores se conservan.
+
+Operación: insertar nuevamente el ID 65
+Resultado: duplicado rechazado; se conserva 65 - Laptop.
+
+Total de productos: 16
+Verificación: resultado obtenido = resultado esperado [CORRECTO]</pre><small>Fuente: ejecución de codigo/pruebas.py · Datos reales sin editar · Estado acumulado</small></section>
+<section id="prueba-5"><h2>Prueba 5 de 9</h2><pre>TECHINVENTORY | PRUEBA 5 DE 9
+Estado acumulado: las pruebas anteriores se conservan.
+
+Operación: eliminar el ID 10
+Caso: nodo hoja; el hijo izquierdo de 20 queda vacío.
+
+Total de productos: 15
+Verificación: resultado obtenido = resultado esperado [CORRECTO]</pre><small>Fuente: ejecución de codigo/pruebas.py · Datos reales sin editar · Estado acumulado</small></section>
+<section id="prueba-6"><h2>Prueba 6 de 9</h2><pre>TECHINVENTORY | PRUEBA 6 DE 9
+Estado acumulado: las pruebas anteriores se conservan.
+
+Operación: eliminar el ID 20
+Caso: un hijo; 25 ocupa el enlace izquierdo del nodo 35.
+
+Total de productos: 14
+Verificación: resultado obtenido = resultado esperado [CORRECTO]</pre><small>Fuente: ejecución de codigo/pruebas.py · Datos reales sin editar · Estado acumulado</small></section>
+<section id="prueba-7"><h2>Prueba 7 de 9</h2><pre>TECHINVENTORY | PRUEBA 7 DE 9
+Estado acumulado: las pruebas anteriores se conservan.
+
+Operación: eliminar el ID 85
+Caso: dos hijos; se usa el sucesor inorden 90 - Tablet.
+El ID 90 conserva el nombre Tablet; 95 pierde su hijo izquierdo.
+
+Total de productos: 13
+Verificación: resultado obtenido = resultado esperado [CORRECTO]</pre><small>Fuente: ejecución de codigo/pruebas.py · Datos reales sin editar · Estado acumulado</small></section>
+<section id="prueba-8"><h2>Prueba 8 de 9</h2><pre>TECHINVENTORY | PRUEBA 8 DE 9
+Estado acumulado: las pruebas anteriores se conservan.
+
+Operación: mostrar el recorrido inorden final
+Resultado: 25, 35, 40, 45, 50, 55, 65, 70, 75, 80, 90, 95, 100
+
+Total de productos: 13
+Verificación: resultado obtenido = resultado esperado [CORRECTO]</pre><small>Fuente: ejecución de codigo/pruebas.py · Datos reales sin editar · Estado acumulado</small></section>
+<section id="prueba-9"><h2>Prueba 9 de 9</h2><pre>TECHINVENTORY | PRUEBA 9 DE 9
+Estado acumulado: las pruebas anteriores se conservan.
+
+Operación: obtener los identificadores mínimo y máximo
+Mínimo: 25 - Adaptador USB
+Máximo: 100 - Smartphone
+
+Total de productos: 13
+Verificación: resultado obtenido = resultado esperado [CORRECTO]</pre><small>Fuente: ejecución de codigo/pruebas.py · Datos reales sin editar · Estado acumulado</small></section>
+</main></html>

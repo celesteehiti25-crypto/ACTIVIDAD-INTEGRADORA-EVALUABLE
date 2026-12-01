@@ -1,0 +1,724 @@
+[
+  {
+    "prueba": 1,
+    "salida": "TECHINVENTORY | PRUEBA 1 DE 9\nEstado acumulado: las pruebas anteriores se conservan.\n\nOperación: buscar el ID 75\nRuta: 65 -> 85 -> 75\nComparaciones conceptuales de claves: 3\nResultado: encontrado 75 - Disco SSD\n\nTotal de productos: 15\nVerificación: resultado obtenido = resultado esperado [CORRECTO]\n",
+    "inorden": [
+      10,
+      20,
+      25,
+      35,
+      40,
+      45,
+      55,
+      65,
+      70,
+      75,
+      80,
+      85,
+      90,
+      95,
+      100
+    ],
+    "productos": [
+      [
+        10,
+        "Cable HDMI"
+      ],
+      [
+        20,
+        "Mouse inalámbrico"
+      ],
+      [
+        25,
+        "Adaptador USB"
+      ],
+      [
+        35,
+        "Teclado mecánico"
+      ],
+      [
+        40,
+        "Webcam"
+      ],
+      [
+        45,
+        "Memoria RAM"
+      ],
+      [
+        55,
+        "Audífonos"
+      ],
+      [
+        65,
+        "Laptop"
+      ],
+      [
+        70,
+        "Router"
+      ],
+      [
+        75,
+        "Disco SSD"
+      ],
+      [
+        80,
+        "Switch de red"
+      ],
+      [
+        85,
+        "Monitor"
+      ],
+      [
+        90,
+        "Tablet"
+      ],
+      [
+        95,
+        "Impresora"
+      ],
+      [
+        100,
+        "Smartphone"
+      ]
+    ]
+  },
+  {
+    "prueba": 2,
+    "salida": "TECHINVENTORY | PRUEBA 2 DE 9\nEstado acumulado: las pruebas anteriores se conservan.\n\nOperación: buscar el ID 99\nRuta: 65 -> 85 -> 95 -> 100\nComparaciones conceptuales de claves: 4\nResultado: ID 99 no encontrado.\n\nTotal de productos: 15\nVerificación: resultado obtenido = resultado esperado [CORRECTO]\n",
+    "inorden": [
+      10,
+      20,
+      25,
+      35,
+      40,
+      45,
+      55,
+      65,
+      70,
+      75,
+      80,
+      85,
+      90,
+      95,
+      100
+    ],
+    "productos": [
+      [
+        10,
+        "Cable HDMI"
+      ],
+      [
+        20,
+        "Mouse inalámbrico"
+      ],
+      [
+        25,
+        "Adaptador USB"
+      ],
+      [
+        35,
+        "Teclado mecánico"
+      ],
+      [
+        40,
+        "Webcam"
+      ],
+      [
+        45,
+        "Memoria RAM"
+      ],
+      [
+        55,
+        "Audífonos"
+      ],
+      [
+        65,
+        "Laptop"
+      ],
+      [
+        70,
+        "Router"
+      ],
+      [
+        75,
+        "Disco SSD"
+      ],
+      [
+        80,
+        "Switch de red"
+      ],
+      [
+        85,
+        "Monitor"
+      ],
+      [
+        90,
+        "Tablet"
+      ],
+      [
+        95,
+        "Impresora"
+      ],
+      [
+        100,
+        "Smartphone"
+      ]
+    ]
+  },
+  {
+    "prueba": 3,
+    "salida": "TECHINVENTORY | PRUEBA 3 DE 9\nEstado acumulado: las pruebas anteriores se conservan.\n\nOperación: insertar el ID 50\nNombre de prueba: Producto de prueba\nResultado: insertado como hijo izquierdo del ID 55.\n\nTotal de productos: 16\nVerificación: resultado obtenido = resultado esperado [CORRECTO]\n",
+    "inorden": [
+      10,
+      20,
+      25,
+      35,
+      40,
+      45,
+      50,
+      55,
+      65,
+      70,
+      75,
+      80,
+      85,
+      90,
+      95,
+      100
+    ],
+    "productos": [
+      [
+        10,
+        "Cable HDMI"
+      ],
+      [
+        20,
+        "Mouse inalámbrico"
+      ],
+      [
+        25,
+        "Adaptador USB"
+      ],
+      [
+        35,
+        "Teclado mecánico"
+      ],
+      [
+        40,
+        "Webcam"
+      ],
+      [
+        45,
+        "Memoria RAM"
+      ],
+      [
+        50,
+        "Producto de prueba"
+      ],
+      [
+        55,
+        "Audífonos"
+      ],
+      [
+        65,
+        "Laptop"
+      ],
+      [
+        70,
+        "Router"
+      ],
+      [
+        75,
+        "Disco SSD"
+      ],
+      [
+        80,
+        "Switch de red"
+      ],
+      [
+        85,
+        "Monitor"
+      ],
+      [
+        90,
+        "Tablet"
+      ],
+      [
+        95,
+        "Impresora"
+      ],
+      [
+        100,
+        "Smartphone"
+      ]
+    ]
+  },
+  {
+    "prueba": 4,
+    "salida": "TECHINVENTORY | PRUEBA 4 DE 9\nEstado acumulado: las pruebas anteriores se conservan.\n\nOperación: insertar nuevamente el ID 65\nResultado: duplicado rechazado; se conserva 65 - Laptop.\n\nTotal de productos: 16\nVerificación: resultado obtenido = resultado esperado [CORRECTO]\n",
+    "inorden": [
+      10,
+      20,
+      25,
+      35,
+      40,
+      45,
+      50,
+      55,
+      65,
+      70,
+      75,
+      80,
+      85,
+      90,
+      95,
+      100
+    ],
+    "productos": [
+      [
+        10,
+        "Cable HDMI"
+      ],
+      [
+        20,
+        "Mouse inalámbrico"
+      ],
+      [
+        25,
+        "Adaptador USB"
+      ],
+      [
+        35,
+        "Teclado mecánico"
+      ],
+      [
+        40,
+        "Webcam"
+      ],
+      [
+        45,
+        "Memoria RAM"
+      ],
+      [
+        50,
+        "Producto de prueba"
+      ],
+      [
+        55,
+        "Audífonos"
+      ],
+      [
+        65,
+        "Laptop"
+      ],
+      [
+        70,
+        "Router"
+      ],
+      [
+        75,
+        "Disco SSD"
+      ],
+      [
+        80,
+        "Switch de red"
+      ],
+      [
+        85,
+        "Monitor"
+      ],
+      [
+        90,
+        "Tablet"
+      ],
+      [
+        95,
+        "Impresora"
+      ],
+      [
+        100,
+        "Smartphone"
+      ]
+    ]
+  },
+  {
+    "prueba": 5,
+    "salida": "TECHINVENTORY | PRUEBA 5 DE 9\nEstado acumulado: las pruebas anteriores se conservan.\n\nOperación: eliminar el ID 10\nCaso: nodo hoja; el hijo izquierdo de 20 queda vacío.\n\nTotal de productos: 15\nVerificación: resultado obtenido = resultado esperado [CORRECTO]\n",
+    "inorden": [
+      20,
+      25,
+      35,
+      40,
+      45,
+      50,
+      55,
+      65,
+      70,
+      75,
+      80,
+      85,
+      90,
+      95,
+      100
+    ],
+    "productos": [
+      [
+        20,
+        "Mouse inalámbrico"
+      ],
+      [
+        25,
+        "Adaptador USB"
+      ],
+      [
+        35,
+        "Teclado mecánico"
+      ],
+      [
+        40,
+        "Webcam"
+      ],
+      [
+        45,
+        "Memoria RAM"
+      ],
+      [
+        50,
+        "Producto de prueba"
+      ],
+      [
+        55,
+        "Audífonos"
+      ],
+      [
+        65,
+        "Laptop"
+      ],
+      [
+        70,
+        "Router"
+      ],
+      [
+        75,
+        "Disco SSD"
+      ],
+      [
+        80,
+        "Switch de red"
+      ],
+      [
+        85,
+        "Monitor"
+      ],
+      [
+        90,
+        "Tablet"
+      ],
+      [
+        95,
+        "Impresora"
+      ],
+      [
+        100,
+        "Smartphone"
+      ]
+    ]
+  },
+  {
+    "prueba": 6,
+    "salida": "TECHINVENTORY | PRUEBA 6 DE 9\nEstado acumulado: las pruebas anteriores se conservan.\n\nOperación: eliminar el ID 20\nCaso: un hijo; 25 ocupa el enlace izquierdo del nodo 35.\n\nTotal de productos: 14\nVerificación: resultado obtenido = resultado esperado [CORRECTO]\n",
+    "inorden": [
+      25,
+      35,
+      40,
+      45,
+      50,
+      55,
+      65,
+      70,
+      75,
+      80,
+      85,
+      90,
+      95,
+      100
+    ],
+    "productos": [
+      [
+        25,
+        "Adaptador USB"
+      ],
+      [
+        35,
+        "Teclado mecánico"
+      ],
+      [
+        40,
+        "Webcam"
+      ],
+      [
+        45,
+        "Memoria RAM"
+      ],
+      [
+        50,
+        "Producto de prueba"
+      ],
+      [
+        55,
+        "Audífonos"
+      ],
+      [
+        65,
+        "Laptop"
+      ],
+      [
+        70,
+        "Router"
+      ],
+      [
+        75,
+        "Disco SSD"
+      ],
+      [
+        80,
+        "Switch de red"
+      ],
+      [
+        85,
+        "Monitor"
+      ],
+      [
+        90,
+        "Tablet"
+      ],
+      [
+        95,
+        "Impresora"
+      ],
+      [
+        100,
+        "Smartphone"
+      ]
+    ]
+  },
+  {
+    "prueba": 7,
+    "salida": "TECHINVENTORY | PRUEBA 7 DE 9\nEstado acumulado: las pruebas anteriores se conservan.\n\nOperación: eliminar el ID 85\nCaso: dos hijos; se usa el sucesor inorden 90 - Tablet.\nEl ID 90 conserva el nombre Tablet; 95 pierde su hijo izquierdo.\n\nTotal de productos: 13\nVerificación: resultado obtenido = resultado esperado [CORRECTO]\n",
+    "inorden": [
+      25,
+      35,
+      40,
+      45,
+      50,
+      55,
+      65,
+      70,
+      75,
+      80,
+      90,
+      95,
+      100
+    ],
+    "productos": [
+      [
+        25,
+        "Adaptador USB"
+      ],
+      [
+        35,
+        "Teclado mecánico"
+      ],
+      [
+        40,
+        "Webcam"
+      ],
+      [
+        45,
+        "Memoria RAM"
+      ],
+      [
+        50,
+        "Producto de prueba"
+      ],
+      [
+        55,
+        "Audífonos"
+      ],
+      [
+        65,
+        "Laptop"
+      ],
+      [
+        70,
+        "Router"
+      ],
+      [
+        75,
+        "Disco SSD"
+      ],
+      [
+        80,
+        "Switch de red"
+      ],
+      [
+        90,
+        "Tablet"
+      ],
+      [
+        95,
+        "Impresora"
+      ],
+      [
+        100,
+        "Smartphone"
+      ]
+    ]
+  },
+  {
+    "prueba": 8,
+    "salida": "TECHINVENTORY | PRUEBA 8 DE 9\nEstado acumulado: las pruebas anteriores se conservan.\n\nOperación: mostrar el recorrido inorden final\nResultado: 25, 35, 40, 45, 50, 55, 65, 70, 75, 80, 90, 95, 100\n\nTotal de productos: 13\nVerificación: resultado obtenido = resultado esperado [CORRECTO]\n",
+    "inorden": [
+      25,
+      35,
+      40,
+      45,
+      50,
+      55,
+      65,
+      70,
+      75,
+      80,
+      90,
+      95,
+      100
+    ],
+    "productos": [
+      [
+        25,
+        "Adaptador USB"
+      ],
+      [
+        35,
+        "Teclado mecánico"
+      ],
+      [
+        40,
+        "Webcam"
+      ],
+      [
+        45,
+        "Memoria RAM"
+      ],
+      [
+        50,
+        "Producto de prueba"
+      ],
+      [
+        55,
+        "Audífonos"
+      ],
+      [
+        65,
+        "Laptop"
+      ],
+      [
+        70,
+        "Router"
+      ],
+      [
+        75,
+        "Disco SSD"
+      ],
+      [
+        80,
+        "Switch de red"
+      ],
+      [
+        90,
+        "Tablet"
+      ],
+      [
+        95,
+        "Impresora"
+      ],
+      [
+        100,
+        "Smartphone"
+      ]
+    ]
+  },
+  {
+    "prueba": 9,
+    "salida": "TECHINVENTORY | PRUEBA 9 DE 9\nEstado acumulado: las pruebas anteriores se conservan.\n\nOperación: obtener los identificadores mínimo y máximo\nMínimo: 25 - Adaptador USB\nMáximo: 100 - Smartphone\n\nTotal de productos: 13\nVerificación: resultado obtenido = resultado esperado [CORRECTO]\n",
+    "inorden": [
+      25,
+      35,
+      40,
+      45,
+      50,
+      55,
+      65,
+      70,
+      75,
+      80,
+      90,
+      95,
+      100
+    ],
+    "productos": [
+      [
+        25,
+        "Adaptador USB"
+      ],
+      [
+        35,
+        "Teclado mecánico"
+      ],
+      [
+        40,
+        "Webcam"
+      ],
+      [
+        45,
+        "Memoria RAM"
+      ],
+      [
+        50,
+        "Producto de prueba"
+      ],
+      [
+        55,
+        "Audífonos"
+      ],
+      [
+        65,
+        "Laptop"
+      ],
+      [
+        70,
+        "Router"
+      ],
+      [
+        75,
+        "Disco SSD"
+      ],
+      [
+        80,
+        "Switch de red"
+      ],
+      [
+        90,
+        "Tablet"
+      ],
+      [
+        95,
+        "Impresora"
+      ],
+      [
+        100,
+        "Smartphone"
+      ]
+    ]
+  }
+]
